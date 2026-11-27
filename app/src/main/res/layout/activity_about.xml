@@ -1,0 +1,148 @@
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3F7FC">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <!-- Page Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="About EcoBill"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Student Picture -->
+        <ImageView
+            android:id="@+id/imgStudent"
+            android:layout_width="130dp"
+            android:layout_height="130dp"
+            android:src="@drawable/nurin"
+            android:scaleType="centerCrop"
+            android:contentDescription="Student profile picture"
+            android:background="#DCE8F5"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Student Information -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="STUDENT INFORMATION"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:id="@+id/tvStudentName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Full Name: NURIN ZAFIRA NOOR AFFENDI"
+            android:textSize="15sp"
+            android:textColor="#263238"
+            android:padding="8dp"/>
+
+        <TextView
+            android:id="@+id/tvStudentID"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Student ID: 2025395617"
+            android:textSize="15sp"
+            android:textColor="#263238"
+            android:padding="8dp"/>
+
+        <TextView
+            android:id="@+id/tvCourse"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Course: CDCS240 - Bachelor of Information technology (Hons.)"
+            android:textSize="15sp"
+            android:textColor="#263238"
+            android:padding="8dp"/>
+
+        <!-- Application Information -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ABOUT THE APPLICATION"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="EcoBill is an Android application designed to estimate monthly electricity bills based on electricity consumption and rebate percentage. It allows users to calculate charges, save bill records and manage their electricity bill history."
+            android:textSize="14sp"
+            android:textColor="#455A64"
+            android:lineSpacingExtra="5dp"/>
+
+        <!-- Instructions -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="HOW TO USE ECOBILL"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. Open the Electricity Bill Calculator.\n\n2. Select the desired month.\n\n3. Enter electricity usage between 1 and 1000 kWh.\n\n4. Select a rebate percentage between 0% and 5% using the slider.\n\n5. Press Calculate Bill to view the total charges and final cost.\n\n6. Press Save Bill to store the calculation in the local database.\n\n7. Select View Bill History to view saved records.\n\n8. Select a record to view its details, update or delete it."
+            android:textSize="14sp"
+            android:textColor="#455A64"
+            android:lineSpacingExtra="5dp"/>
+
+        <!-- GitHub URL -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="APPLICATION WEBSITE"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/tvGithub"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Visit EcoBill GitHub Repository"
+            android:textSize="14sp"
+            android:textColor="#1565C0"
+            android:textStyle="bold"
+            android:padding="8dp"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <!-- Copyright -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="© 2026 EcoBill. All Rights Reserved."
+            android:textSize="12sp"
+            android:textColor="#78909C"
+            android:gravity="center"
+            android:layout_marginTop="32dp"
+            android:layout_marginBottom="20dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
